@@ -40,6 +40,6 @@ As default we're using RT kernel `PREEMPT_RT` make sure Everything is running on
 
 ### HydraPWK For daily use (Daily driven)
 
-we doesn't recommend `HydraPWK` for `daily use` and not for usual Desktop, with another word HydraPWK `not` for all `people`
+we don't recommend `HydraPWK` for `daily use` and not for usual Desktop, with another word HydraPWK `not` for all `people`
 
 > Message from HydraPWK: "Use it? shutdown it"
